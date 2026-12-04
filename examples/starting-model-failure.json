@@ -1,0 +1,23 @@
+{
+  "source": "Milestone 3 run ad9d20f05e89, 2026-11-01. Saved output, not a new inference request.",
+  "extraction": {
+    "form_type": "three_year_old",
+    "age_months": 38,
+    "items": {
+      "6A.1": {
+        "status": "demonstrated",
+        "evidence": "Item number 1 is clearly circled."
+      },
+      "6A.2": {
+        "status": "demonstrated",
+        "evidence": "Item number 2 is clearly circled."
+      },
+      "6A.3": {
+        "status": "not_demonstrated",
+        "evidence": "Item number 3 has a clear slash through it."
+      }
+    },
+    "review_notes": []
+  },
+  "raw_output": "{\"decision\": \"suggestion\", \"selected_item\": \"6A.1\", \"learning_focus\": \"Exploring groups of 2\", \"screening_evidence\": \"6A.1 (Understands two) is recorded as not demonstrated. Other unresolved items require separate review.\", \"activity\": \"During supervised small-group play, place 2 large classroom counters in a line. Count together while moving each counter, then invite the child to make another group of 2 with adult support.\", \"observation_prompt\": \"Observe how the child forms a group of 2, coordinates number words with objects, and describes how many there are. Note what support helps.\", \"elof_goal_id\": \"P-MATH 3\", \"source_page\": 61}"
+}

@@ -1,0 +1,12 @@
+streamlit>=1.50,<2
+numpy<2
+pyarrow>=14,<20
+torch>=2.2,<3
+transformers==4.46.3
+accelerate>=1,<2
+pandas
+jsonschema
+openai
+python-dotenv
+pymupdf
+scikit-learn
