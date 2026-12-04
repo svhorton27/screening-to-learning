@@ -6,6 +6,9 @@ I developed this graduate research prototype to explore how educators could turn
 
 ![Application architecture](docs/cover.svg)
 
+
+**[Read the full case study](https://svhorton27.github.io/github-portfolio/lumo-test/lumo/screening-to-learning.html)**
+
 ## How it works
 
 1. A Streamlit interface accepts a completed three-year-old screening PDF.
@@ -37,30 +40,18 @@ The test cases were constructed, and the benchmark was reused during development
 
 The example records two and three as demonstrated, and five as not demonstrated. The revised model generated a groups-of-five activity. The separate [starting-model failure](examples/starting-model-failure.json) records an earlier incorrect response, not the revised result or new inference.
 
-## Repository contents
+## Explore the source code
 
-- `app.py` — Streamlit interface
-- `pipeline.py` — PDF extraction, retrieval, local model inference and checks
-- `settings.py` — environment-based configuration
-- `data/prompts.json` — extraction and recommendation prompts
-- `examples/` — archived, non-identifying item-level example
-- `docs/` — architecture, benchmark and recorded application visuals
+- [app.py](app.py) — Streamlit interface
+- [pipeline.py](pipeline.py) — PDF extraction, retrieval, local model inference and checks
+- [settings.py](settings.py) — environment-based configuration
+- [data/prompts.json](data/prompts.json) — extraction and recommendation prompts
+- [examples/](examples/) — archived, non-identifying item-level example
+- [docs/](docs/) — architecture, benchmark and recorded application visuals
 
-## Local setup (requires original project assets)
+## Project scope and availability
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Copy `.env.example` to `.env` and supply your own API key and path to the completed revised model checkpoint. The checkpoint must include model/tokenizer files and the original run metadata (`configuration.json` and `training_completed.json` in its parent folder). The original ELOF PDF used for this project must be placed at `data/elof_framework.pdf`; the retrieval code uses the layout and page positions of that specific version. Obtain the framework from its official publisher, the Office of Head Start, and verify compatibility before use.
-
-```bash
-streamlit run app.py
-```
-
-This public repository is a source-code and recorded-results showcase, not a self-contained runnable distribution. Model weights, full training notebooks, training helper modules, datasets and original framework PDF are not included. Live inference requires those applicable external assets and a paid API credential. No live deployment is claimed. The public package has not been end-to-end rerun.
+This repository showcases source code and recorded results. Model weights, full training notebooks, training helper modules, datasets and the original ELOF PDF are not included. Live inference depends on the revised checkpoint, framework and API access. No live deployment is claimed, and the public package has not been end-to-end rerun.
 
 ## Responsible AI
 
@@ -69,3 +60,7 @@ Use synthetic or appropriately authorized de-identified materials only. The PDF 
 ## Technologies
 
 Python, Streamlit, OpenAI, Hugging Face Transformers, PyTorch, PyMuPDF, scikit-learn and JSON Schema.
+
+## Author
+
+Sierra Horton · [Professional portfolio](https://svhorton27.github.io/github-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sierravhorton)
